@@ -32,8 +32,6 @@ Quirio_Monitor/
 ├── requirements.txt
 ├── INICIAR_QUIRIO_MONITOR.bat
 ├── README.md
-├── docs/
-│   └── GUIA_DE_USO_Y_EXPOSICION.md
 └── data/
     └── dataset_maestro_horario_47278214.csv
 ```
